@@ -54,7 +54,7 @@ export interface WeddingData {
   dateSummary: string;
   islamicDateSummary: string;
   locationSummary: string;
-  targetDateTimeISO: string; // Nikah target in IST: 2026-10-18T12:30:00+05:30
+  targetDateTimeISO: string; // Walima target in IST: 2027-01-31T19:00:00+05:30
   mainInvitationMessage: {
     heading: string;
     invitationBy: string;
@@ -139,29 +139,29 @@ export const weddingData: WeddingData = {
     shortName: "Shoeb",
   },
   monogram: "S & A",
-  dateSummary: "30 January 2027",
-  islamicDateSummary: "22nd Sha'ban 1448 Hijri",
-  locationSummary: "THE GOLDEN MARRIAGE GROUND",
-  targetDateTimeISO: "2027-01-30T19:00:00+05:30",
+  dateSummary: "31 January 2027",
+  islamicDateSummary: "23rd Sha'ban 1448 Hijri",
+  locationSummary: "Jivdani Shaadi Ground",
+  targetDateTimeISO: "2027-01-31T19:00:00+05:30",
   mainInvitationMessage: {
-    heading: "Wedding Invitation",
+    heading: "Dawat-e-Walima Invitation",
     invitationBy: "Mr. Shamsheer Khan & Family",
-    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the marriage of their beloved son, Shoeb Khan with Aiyesha Siddiqua.",
+    body: "cordially solicit your gracious presence and blessings on the auspicious occasion of the Dawat-e-Walima of their beloved son, Shoeb Khan with Aiyesha Siddiqua.",
     eventInvite:
-      "With the blessings of Allah and our families, we invite you to join us for the Mehfil-e-Nikah and Dawat-e-Walima.",
+      "With the blessings of Allah and our families, we invite you to join us for the Dawat-e-Walima.",
   },
   urduInvitation: {
     bismillahUrdu: "اللہ کے نام سے شروع جو نہایت مہربان، نہایت رحم والا ہے",
-    heading: "دعوت نامہ شادی",
+    heading: "دعوتِ ولیمہ",
     invitationBy: "جناب شمشیر خان و اہلِ خانہ",
-    body: "نہایت مسرت اور احترام کے ساتھ آپ کو اپنے پیارے بیٹے، شعیب خان کی عائشہ صدیقہ کے ساتھ شادیِ خانہ آبادی کے پرمسرت موقع پر شرکت اور دعاؤں کی پُرخلوص دعوت دیتے ہیں۔",
+    body: "نہایت مسرت اور احترام کے ساتھ آپ کو اپنے پیارے بیٹے، شعیب خان کی عائشہ صدیقہ کے ساتھ دعوتِ ولیمہ کے پرمسرت موقع پر شرکت اور دعاؤں کی پُرخلوص دعوت دیتے ہیں۔",
     groomLabel: "دولہا",
     groomName: "شعیب خان",
     connector: "ہمراہ",
     brideLabel: "دلہن",
     brideName: "عائشہ صدیقہ",
     eventInvite:
-      "اللہ تعالیٰ کے فضل و کرم اور ہمارے خاندانوں کی دعاؤں کے ساتھ، آپ کو محفلِ نکاح اور دعوتِ ولیمہ میں شرکت کی مودبانہ درخواست کی جاتی ہے۔",
+      "اللہ تعالیٰ کے فضل و کرم اور ہمارے خاندانوں کی دعاؤں کے ساتھ، آپ کو دعوتِ ولیمہ میں شرکت کی مودبانہ درخواست کی جاتی ہے۔",
     closing: "ان شاء اللہ",
   },
   urduFamilies: {
@@ -193,26 +193,8 @@ export const weddingData: WeddingData = {
 
   events: [
     {
-      id: "nikah",
-      name: "Mehfil-e-Nikah",
-      subTitle: "The Sacred Marriage Ceremony",
-      date: "Saturday, 30 January 2027",
-      dateISO: "2027-01-30",
-      islamicDate: "22nd Sha'ban 1448 Hijri (Inshallah  )",
-      time: "7:00 PM onwards",
-      venue: "THE GOLDEN MARRIAGE GROUND",
-      address:
-        "behind Buddha Statue, opp. Shiv Temple, Nala Sopara, Samel Pada, Nalasopara West, Vasai-Virar, Mumbai, Maharashtra 401203",
-      city: "",
-      state: "",
-      country: "India",
-      mapsSearchUrl:
-        "https://www.google.com/maps/place/THE+GOLDEN+MARRIAGE+GROUND/@19.41917,72.8013881,17z/data=!3m1!4b1!4m12!1m5!3m4!2zMTnCsDI2JzI2LjUiTiA3MsKwNDgnNTUuOSJF!8m2!3d19.4406944!4d72.8155278!3m5!1s0x3be7ab5478a02df3:0xdbf1b6f058d3a44c!8m2!3d19.41917!4d72.803963!16s%2Fg%2F11p211cx5c?entry=ttu&g_ep=EgoyMDI2MTEyMi4wIKXMDSoASAFQAw%3D%3D",
-      badge: "Nikah Ceremony",
-    },
-    {
-      id: "Walima",
-      name: "Dawat-e-walima",
+      id: "walima",
+      name: "Dawat-e-Walima",
       subTitle: "The Joyful Reception",
       date: "Sunday, 31 January 2027",
       dateISO: "2027-01-31",
@@ -262,15 +244,15 @@ export const weddingData: WeddingData = {
     sbtFamilyCompliments: "With Best Compliments: Khan Family",
   },
   shareDetails: {
-    title: "Wedding Invitation — Shoeb & Aiyesha",
+    title: "Dawat-e-Walima Invitation — Shoeb & Aiyesha",
     messageText:
-      "Wedding Invitation — Shoeb  & Aiyesha\n\nMehfil-e-Nikah: 30 January 2027 (22nd Sha'ban 1448 Hijri) at 7:00 PM onwards, THE GOLDEN MARRIAGE GROUND.\n\nDawat-e-Walima: 31 January 2027 (23rd Sha'ban 1448 Hijri), Jivdani Shaadi Ground.\n\nWe warmly invite you to join us and bless the couple.",
+      "Dawat-e-Walima Invitation — Shoeb & Aiyesha\n\nDawat-e-Walima: Sunday, 31 January 2027 (23rd Sha'ban 1448 Hijri) at 7:00 PM onwards, Jivdani Shaadi Ground, D-Mart, opposite SBS Global School, Ekvira Darshan, Virar East, Vasai-Virar, Maharashtra 401305.\n\nWe warmly invite you to join us and bless the couple.",
   },
   qrCode: {
     imageSrc: "/images/wedding-qr.png",
     title: "Digital Invitation QR Code",
     caption:
-      "Supplied wedding invitation QR code. Scan with your camera or QR reader to view.",
+      "Supplied Walima invitation QR code. Scan with your camera or QR reader to view.",
   },
 };
 

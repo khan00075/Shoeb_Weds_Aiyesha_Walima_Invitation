@@ -80,11 +80,11 @@ export function ShareInvitation({
       </div>
 
       <h2 className="font-display text-2xl sm:text-4xl font-bold text-[#243A2D] mb-2">
-        Share Wedding Invitation
+        Share Walima Invitation
       </h2>
 
       <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F] max-w-lg mx-auto mb-6">
-        Share this auspicious wedding invitation with beloved family, relatives,
+        Share this auspicious Dawat-e-Walima invitation with beloved family, relatives,
         and friends via WhatsApp or messaging.
       </p>
 
@@ -177,7 +177,7 @@ export function ShareInvitation({
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="Share Wedding Invitation"
+          aria-label="Share Walima Invitation"
           className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6 overflow-y-auto animate-fade-in"
           onClick={onCloseModal}
         >

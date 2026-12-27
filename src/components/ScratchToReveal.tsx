@@ -306,9 +306,9 @@ export function ScratchToReveal() {
                   {weddingData.bride.shortName}
                 </h4>
 
-                {/* Dates */}
+                {/* Date */}
                 <p className="font-serif text-[10px] sm:text-xs text-[#554C3E] mt-2 sm:mt-2.5 font-medium tracking-wide">
-                  30 &amp; 31 January 2027
+                  {weddingData.dateSummary}
                 </p>
               </div>
             </div>

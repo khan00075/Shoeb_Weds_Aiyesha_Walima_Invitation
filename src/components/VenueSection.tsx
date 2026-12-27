@@ -4,7 +4,14 @@ import React, { useState } from "react";
 import { weddingData } from "@/data/wedding";
 import { copyToClipboard } from "@/lib/clipboard";
 import { OrnamentalDivider } from "./OrnamentalDivider";
-import { MapPin, Navigation, Copy, Check, ExternalLink, Info } from "lucide-react";
+import {
+  MapPin,
+  Navigation,
+  Copy,
+  Check,
+  ExternalLink,
+  Info,
+} from "lucide-react";
 
 export function VenueSection() {
   const [copiedId, setCopiedId] = useState<string | null>(null);
@@ -17,7 +24,10 @@ export function VenueSection() {
   };
 
   return (
-    <section id="venue" className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative">
+    <section
+      id="venue"
+      className="py-20 sm:py-28 px-4 sm:px-6 bg-[#F8F3E8] relative"
+    >
       <div className="max-w-5xl mx-auto">
         {/* Section Heading */}
         <div className="text-center max-w-2xl mx-auto mb-14">
@@ -25,16 +35,17 @@ export function VenueSection() {
             Location &amp; Travel
           </span>
           <h2 className="font-display text-3xl sm:text-5xl text-[#243A2D] font-bold tracking-tight mt-2 mb-3">
-            Venues &amp; Directions
+            Venue &amp; Directions
           </h2>
           <p className="font-serif italic text-sm sm:text-base text-[#5E5A4F]">
-            Easily locate both ceremonial venues. Click below to open directions in Google Maps.
+            Easily locate the Walima venue. Click below to open directions in
+            Google Maps.
           </p>
           <OrnamentalDivider variant="gold" symbol="floral" className="mt-4" />
         </div>
 
-        {/* Venues Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        {/* Centered Walima Venue Card */}
+        <div className="max-w-xl mx-auto">
           {weddingData.events.map((event) => {
             const locationParts = [event.city, event.state, event.country]
               .filter(Boolean)
@@ -45,7 +56,6 @@ export function VenueSection() {
             const fullAddress = addressParts
               ? `${event.venue}, ${addressParts}`
               : event.venue;
-            const isNikah = event.id === "nikah";
 
             return (
               <div
@@ -55,7 +65,7 @@ export function VenueSection() {
                 {/* Header Banner */}
                 <div className="bg-[#243A2D] text-white p-6 sm:p-7 relative">
                   <div className="inline-block px-3 py-1 rounded-full bg-[#B58B35]/25 border border-[#E5C365]/30 text-[#E5C365] text-xs font-serif uppercase tracking-widest font-semibold mb-2">
-                    {isNikah ? "Nikah Venue" : "Valima Venue"}
+                    Walima Venue
                   </div>
                   <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#F8F3E8]">
                     {event.venue}
@@ -97,7 +107,9 @@ export function VenueSection() {
                     <div className="p-3.5 rounded-xl bg-[#F8F3E8] border border-[#B58B35]/20 flex items-start gap-2.5 text-xs text-[#5E5A4F] font-serif">
                       <Info className="w-4 h-4 text-[#B58B35] shrink-0 mt-0.5" />
                       <p>
-                        The direction button below initiates a Google Maps location search using this verified venue name and address.
+                        The direction button below initiates a Google Maps
+                        location search using this verified venue name and
+                        address.
                       </p>
                     </div>
                   </div>
@@ -143,4 +155,3 @@ export function VenueSection() {
     </section>
   );
 }
-

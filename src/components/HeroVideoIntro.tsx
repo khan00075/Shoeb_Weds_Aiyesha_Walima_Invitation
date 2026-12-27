@@ -208,7 +208,7 @@ export function HeroVideoIntro({
               {weddingData.groom.shortName} &amp; {weddingData.bride.shortName}
             </h1>
             <p className="font-serif text-xs uppercase tracking-widest text-[#E5C365] mt-1 mb-6">
-              Wedding Invitation
+              Dawat-e-Walima Invitation
             </p>
 
             {/* Pulsing Gold Play Button */}

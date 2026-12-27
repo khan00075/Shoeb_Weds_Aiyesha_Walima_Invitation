@@ -34,10 +34,10 @@ export function WeddingCountdown() {
       } else {
         const days = Math.floor(difference / (1000 * 60 * 60 * 24));
         const hours = Math.floor(
-          (difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+          (difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
         );
         const minutes = Math.floor(
-          (difference % (1000 * 60 * 60)) / (1000 * 60)
+          (difference % (1000 * 60 * 60)) / (1000 * 60),
         );
         const seconds = Math.floor((difference % (1000 * 60)) / 1000);
 
@@ -72,7 +72,7 @@ export function WeddingCountdown() {
       <div className="relative z-10 max-w-4xl mx-auto text-center">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#B58B35]/20 border border-[#B58B35]/40 text-[#E5C365] text-xs font-serif uppercase tracking-widest mb-4">
           <Clock className="w-3.5 h-3.5" />
-          <span>Countdown to the Nikah</span>
+          <span>Countdown to the Walima</span>
         </div>
 
         <h2 className="font-display text-2xl sm:text-4xl text-[#F8F3E8] font-bold tracking-tight mb-2">
@@ -80,7 +80,7 @@ export function WeddingCountdown() {
         </h2>
 
         <p className="font-serif italic text-sm sm:text-base text-[#9DA78B] max-w-lg mx-auto mb-6">
-          Mehfil-e-Nikah commences on Saturday, 30 January 2027 at 7:00 PM IST
+          Dawat-e-Walima commences on Sunday, 31 January 2027 at 7:00 PM IST
         </p>
 
         <OrnamentalDivider variant="gold" symbol="star" className="my-4" />
@@ -89,11 +89,12 @@ export function WeddingCountdown() {
           <div className="my-8 p-6 sm:p-8 rounded-2xl bg-[#243A2D] border border-[#B58B35] max-w-lg mx-auto shadow-xl">
             <Heart className="w-8 h-8 text-[#E5C365] mx-auto mb-3 animate-pulse" />
             <h3 className="font-display text-xl sm:text-2xl text-[#E5C365] font-semibold mb-2">
-              The Celebrations Have Commenced!
+              The Celebration Has Commenced!
             </h3>
             <p className="font-serif text-sm sm:text-base text-[#F8F3E8]/90">
-              Alhamdulillah, the auspicious union is underway. May Allah shower
-              His eternal blessings, love, and barakah upon the couple.
+              Alhamdulillah, the Dawat-e-Walima celebration is underway. May
+              Allah shower His eternal blessings, love, and barakah upon the
+              couple.
             </p>
           </div>
         ) : (

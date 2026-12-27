@@ -112,7 +112,7 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#243A2D] hover:bg-[#18281F] text-[#F8F3E8] font-serif font-medium text-xs sm:text-sm tracking-wider uppercase shadow-md hover:shadow-lg transition-all duration-300 hover:scale-103"
           >
             <Sparkles className="w-3.5 h-3.5 text-[#E5C365]" />
-            <span>Event Celebrations</span>
+            <span>Walima Details</span>
           </a>
 
           <a

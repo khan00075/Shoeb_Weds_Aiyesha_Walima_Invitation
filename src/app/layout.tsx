@@ -60,16 +60,16 @@ const ogImageUrl = `${siteUrl}/images/og-thumbnail.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Shoeb & Aiyesha — Wedding Invitation",
+  title: "Shoeb & Aiyesha — Dawat-e-Walima Invitation",
   description:
-    "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
+    "A digital invitation for the Dawat-e-Walima of Shoeb Khan & Aiyesha Siddiqua on Sunday, 31 January 2027 at Jivdani Shaadi Ground.",
   openGraph: {
     url: siteUrl,
-    siteName: "Shoeb & Aiyesha Wedding Invitation",
+    siteName: "Shoeb & Aiyesha Walima Invitation",
     locale: "en_IN",
-    title: "Shoeb & Aiyesha — Wedding Invitation",
+    title: "Shoeb & Aiyesha — Dawat-e-Walima Invitation",
     description:
-      "A wedding invitation for the Mehfil-e-Nikah on 30 January 2027 and Dawat-e-Valima on 31 January 2027.",
+      "A digital invitation for the Dawat-e-Walima of Shoeb Khan & Aiyesha Siddiqua on Sunday, 31 January 2027 at Jivdani Shaadi Ground.",
     images: [
       {
         url: ogImageUrl,
@@ -77,16 +77,16 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/jpeg",
-        alt: "Wedding Invitation - Shoeb & Aiyesha",
+        alt: "Dawat-e-Walima Invitation - Shoeb & Aiyesha",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shoeb & Aiyesha — Wedding Invitation",
+    title: "Shoeb & Aiyesha — Dawat-e-Walima Invitation",
     description:
-      "Mehfil-e-Nikah: 30 January 2027 | Dawat-e-Valima: 31 January 2027",
+      "Dawat-e-Walima: Sunday, 31 January 2027 | Jivdani Shaadi Ground",
     images: [ogImageUrl],
   },
   icons: {

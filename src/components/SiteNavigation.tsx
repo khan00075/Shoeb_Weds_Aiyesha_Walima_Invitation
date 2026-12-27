@@ -26,7 +26,7 @@ export function SiteNavigation({ onOpenShareModal }: SiteNavigationProps) {
 
   const navLinks = [
     { name: "Invitation", href: "#invitation" },
-    { name: "Celebrations", href: "#celebrations" },
+    { name: "Walima", href: "#celebrations" },
     { name: "Our Families", href: "#families" },
     { name: "Venue", href: "#venue" },
   ];
