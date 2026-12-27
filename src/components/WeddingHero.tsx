@@ -28,7 +28,9 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
             <div className="w-full h-full rounded-full border border-[#B58B35]/40 flex items-center justify-center">
               <span className="font-display text-[#B58B35] text-sm sm:text-base font-bold leading-none whitespace-nowrap inline-flex items-center justify-center gap-1 tracking-normal">
                 <span>S</span>
-                <span className="font-script text-lg sm:text-xl font-normal leading-none">&amp;</span>
+                <span className="font-script text-lg sm:text-xl font-normal leading-none">
+                  &amp;
+                </span>
                 <span>A</span>
               </span>
             </div>
@@ -75,8 +77,8 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
           <div className="relative rounded-3xl p-2 sm:p-3 bg-gradient-to-b from-[#E5C365]/30 via-[#B58B35]/20 to-[#243A2D]/10 shadow-2xl">
             <div className="relative rounded-2xl overflow-hidden border border-[#B58B35]/50 bg-white aspect-[3/2] shadow-inner">
               <Image
-                src="/images/wedding-artwork.jpg"
-                alt="Shoeb Khan & Aiyesha Illustrated Wedding Artwork"
+                src="/images/wedding-artwork-walima.jpg"
+                alt="Shoeb Khan & Aiyesha Illustrated Walima Artwork"
                 fill
                 priority
                 sizes="(max-width: 640px) 90vw, (max-width: 1024px) 500px, 600px"
@@ -96,7 +98,9 @@ export function WeddingHero({ onOpenVideo }: WeddingHeroProps) {
             <Calendar className="w-4 h-4 text-[#B58B35]" />
             <span className="font-semibold">{weddingData.dateSummary}</span>
             <span className="text-[#9DA78B]">|</span>
-            <span className="text-[#5E5A4F]">{weddingData.islamicDateSummary}</span>
+            <span className="text-[#5E5A4F]">
+              {weddingData.islamicDateSummary}
+            </span>
           </div>
 
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/80 border border-[#B58B35]/30 shadow-xs text-xs sm:text-sm font-serif text-[#243A2D]">

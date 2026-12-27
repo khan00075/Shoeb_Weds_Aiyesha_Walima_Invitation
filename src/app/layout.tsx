@@ -56,7 +56,7 @@ function getSiteUrl(): string {
 }
 
 const siteUrl = getSiteUrl();
-const ogImageUrl = `${siteUrl}/images/og-thumbnail.jpg`;
+const ogImageUrl = `${siteUrl}/images/og-thumbnail-walima.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

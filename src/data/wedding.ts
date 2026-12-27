@@ -262,7 +262,7 @@ export const galleryItems: GalleryItem[] = [
     title: "Wedding Floral Artwork",
     caption:
       "Commemorative illustrated wedding artwork of Shoeb  & Aiyesha with pink floral wreath and royal crest.",
-    src: "/images/wedding-qr.png",
+    src: "/images/wedding-artwork.jpg",
     alt: "Shoeb weds Aiyesha illustrated wedding artwork",
     tag: "Artwork",
   },
